@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FotoGPS Drive</string>
+
+    <!-- Cámara -->
+    <string name="camara_sin_permiso_titulo">Falta el permiso de cámara</string>
+    <string name="camara_sin_permiso_texto">FotoGPS Drive necesita la cámara para hacer fotos. Sin ese permiso no puede funcionar.</string>
+    <string name="conceder_permiso">Conceder permiso</string>
+    <string name="disparar">Hacer foto</string>
+    <string name="linterna">Linterna</string>
+    <string name="cambiar_camara">Cambiar de cámara</string>
+    <string name="ver_fotos">Ver fotos hechas</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="foto_guardada">Foto guardada: %1$s</string>
+    <string name="foto_guardada_sin_posicion">Foto guardada sin posición: %1$s</string>
+    <string name="foto_guardada_posicion_antigua">Foto guardada con posición antigua: %1$s</string>
+    <string name="error_guardar_foto">No se ha podido guardar la foto: %1$s</string>
+    <string name="error_camara">Error de cámara: %1$s</string>
+
+    <!-- GPS -->
+    <string name="gps_sin_permiso">Sin permiso de ubicación: las fotos irán sin coordenadas</string>
+    <string name="gps_apagado">Ubicación del móvil apagada</string>
+    <string name="gps_buscando">Buscando posición…</string>
+    <string name="gps_datos">%1$s, %2$s · ±%3$d m · hace %4$d s</string>
+    <string name="sin_posicion">Sin posición</string>
+    <string name="posicion_antigua">Posición antigua</string>
+
+    <!-- Nota -->
+    <string name="nota_titulo">Nota para esta foto (opcional)</string>
+    <string name="nota_placeholder">Escribe una nota corta…</string>
+    <string name="guardar_nota">Guardar nota</string>
+    <string name="sin_nota">Sin nota</string>
+    <string name="nota_guardada">Nota guardada</string>
+
+    <!-- Galería / detalle -->
+    <string name="galeria_titulo">Fotos hechas</string>
+    <string name="galeria_vacia">Todavía no hay fotos. Haz la primera desde la cámara.</string>
+    <string name="volver">Volver</string>
+    <string name="compartir_foto">Compartir foto</string>
+    <string name="compartir_json">Compartir JSON</string>
+    <string name="abrir_en_mapa">Abrir en el mapa</string>
+    <string name="detalle_coordenadas">%1$s, %2$s (±%3$s m)</string>
+    <string name="detalle_sin_coordenadas">Sin coordenadas</string>
+    <string name="detalle_fecha">Fecha: %1$s</string>
+    <string name="detalle_archivo">Archivo: %1$s</string>
+    <string name="editar_nota">Editar nota</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+
+    <!-- Ajustes -->
+    <string name="ajustes_titulo">Ajustes</string>
+    <string name="ajuste_nota_tras_disparo">Pedir nota tras disparar</string>
+    <string name="ajuste_nota_tras_disparo_desc">Muestra un campo de nota opcional después de cada foto, sin bloquear la cámara.</string>
+    <string name="ajustes_aviso_almacenamiento">Las fotos se guardan en el almacenamiento propio de la aplicación: no aparecen en la galería del móvil y se perderían si desinstalas la app antes de que suban a Drive (la subida llega en la fase 2). Usa «Compartir foto» o «Compartir JSON» en el detalle de cada foto para sacar una copia.</string>
+    <string name="version">Versión %1$s (fase 1: cámara y GPS)</string>
+</resources>

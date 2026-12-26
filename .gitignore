@@ -1,0 +1,34 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+*/build/
+out/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration (SDK path, machine-specific)
+local.properties
+
+# Signing: NEVER commit keystores or credentials
+*.jks
+*.keystore
+*.p12
+keystore.properties
+signing.properties
+credentials.properties
+
+# APK/AAB deliverables are published separately, not committed
+*.apk
+*.aab
+*.apks
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

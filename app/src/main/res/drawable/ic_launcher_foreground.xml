@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Cuerpo de la cámara -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,40 L38,40 L43,32 L65,32 L70,40 L84,40 Q88,40 88,44 L88,74 Q88,78 84,78 L24,78 Q20,78 20,74 L20,44 Q20,40 24,40 Z" />
+    <!-- Objetivo -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M54,46 m-11,0 a11,11 0 1,0 22,0 a11,11 0 1,0 -22,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,51 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0" />
+    <!-- Pin de mapa sobre la cámara -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M78,14 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0 M78,14 L70,30 Q78,38 86,30 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M78,14 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>
